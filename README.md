@@ -1,8 +1,14 @@
-# ARC-210 Radio Control Panel for DCS A-10C II using a 3.5" SPI TFT display and DCS-BIOS — November 16, 2026
+# ARC-210 Radio Control Panel for DCS A-10C II using a 3.5" SPI TFT display and DCS-BIOS — November 21, 2026
+
+**Last updated: November 21, 2026 at 7:07 PM MST (America/Denver)**
 
 **November 14, 2026 — Main Board withdrawn.** I’ve withdrawn the ARC-210 Main Board v1.1 after finding that the PCB interferes with the body of the SQL On/Off switch during assembly. Please hold off on ordering this board. I’ll repost the files after I revise the layout and verify the fit. [Main Board status](PCBs/Master%20Board/)
 
-**Last updated: November 16, 2026**
+## Project break and next steps
+
+I’m taking a break from the radio projects because I’m feeling burned out. I plan to buy the **revised ARC-210 Main Board in December 2026**, then resume the ARC-210 assembly and testing. This is my plan, not a fixed restart date.
+
+The ARC-164 remains on hold while I take this break and return to the ARC-210. I haven’t set a date to resume the ARC-164. [ARC-164 project](https://github.com/dgdimick/ARC-164-DCS-Display)
 
 ## Main Board and button backlighting update — November 16, 2026
 
@@ -14,7 +20,7 @@ I’m getting a little burned out on the project, so I’m leaving the Button Ma
 
 I’m building a working ARC-210 radio panel for the DCS A-10C II using a Teensy 4.1, a 3.5-inch ILI9488 TFT display, custom PCBs, and 3D-printed parts, with DCS-BIOS for live radio data and cockpit control. I’m sharing the files and what I learn along the way so you can build your own.
 
-I spend about **8 hours a day on my SIMPIT projects**, including working on the code, PCB design, assembly, and test fitting.
+When I’m actively working on my SIMPIT projects, I spend about **8 hours a day** on code, PCB design, assembly, and test fitting. I’m currently taking a break.
 
 **Frequency controls:** I use **rotary encoders** for the frequency controls in this build, rather than the **ten-position rotary switches used in the real ARC-210**. **For Version 2, I plan to replace the five frequency encoders with rotary switches and mount the existing Main Board lower behind the panel.** See [Future thoughts and plans](Docs/Future-Thoughts.md) for the planned redesign; there is no release date yet.
 
