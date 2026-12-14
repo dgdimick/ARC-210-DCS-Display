@@ -9,7 +9,7 @@ These optional scripts set the display name for a serial device listed under **P
 - `Set-ARC210-USBName.ps1` — MD5 `89d1e2c65d4427ac4ab343a9b79a28d5`
 - `Restore-ARC210-USBName.ps1` — MD5 `38a35af76d98421f74c55add24c219e9`
 
-This tool is provided as is. I made every effort to test it and have used it on my Windows PC without any issues.
+**This tool is provided as is. I made every effort to test it and have used it on my Windows PC without any issues.**
 
 I tested both the rename and restore scripts and the steps for running them in PowerShell as administrator. All three worked on my Windows PC.
 
